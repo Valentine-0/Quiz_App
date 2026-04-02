@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+.panel {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.question-container {
+    margin: 10px;
+    padding: 5px;
+    width: 80vw;
+    min-height: 10vh;
+    background-color: #c7dddf;
+    font-size: x-large;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.question-container h4 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+}
+
+.progress {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 20px;
+    background-color: #4CAF50;
+    border-radius: 8px;
+    transition: width 0.5s ease-in-out;
+}
+
+#question-number {
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.result {
+    margin: 10px;
+    padding: 5px;
+    width: 80vw;
+    height: 10vh;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+.option-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 10px;
+    padding: 5px;
+    width: 80vw;
+    min-height: 20vh;
+    background-color: #9eb1b3;
+    border-radius: 15px;
+}
+
+.option {
+    padding: 10px;
+    width: 15vw;
+    height: auto;
+    min-height: 10vh;
+    font-size: larger;
+    background-color: lightskyblue;
+    border-radius: 25%;
+}
+
+.option:hover {
+    background-color: lightgoldenrodyellow;
+}
+
+.navigation {
+    width: 80vw;
+    height: 10vh;
+    margin: 10px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #c7dddf;
+    border-radius: 15px;
+}
+
+.previous, .evaluate, .next {
+    width: 22vw;
+    height: 8vh;
+    padding: 5px;
+    font-size: larger;
+    border: none;
+    border-radius: 10px;
+}
+
+.previous {
+    display: none;
+    color: white;
+    background-color: #9eb1b3;
+}
+
+.evaluate {
+    background-color: #50DBB4;
+}
+
+.next {
+    color: white;
+    background-color: #BF3325;
+}
